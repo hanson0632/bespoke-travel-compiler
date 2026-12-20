@@ -58,3 +58,6 @@ See [`examples/demo-audit.md`](./examples/demo-audit.md) for a anonymized before
 ## License
 
 [MIT](./LICENSE)
+
+
+Note: SKILL.md is currently written in Chinese.
